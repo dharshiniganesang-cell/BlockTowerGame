@@ -1,0 +1,6 @@
+# depslib dependency file v1.0
+1790251518 source:c:\users\mypc\onedrive\desktop\block tower game\main.c
+	<stdio.h>
+	<stdlib.h>
+	<string.h>
+
